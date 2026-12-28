@@ -1,0 +1,11 @@
+[build]
+  # The site is published from the repository root, so the Apple association
+  # file is copied from public/ to the path iOS requests.
+  publish = "."
+  command = "mkdir -p .well-known && cp public/.well-known/apple-app-site-association .well-known/apple-app-site-association"
+
+# The file has no extension, so its content type has to be set explicitly.
+[[headers]]
+  for = "/.well-known/apple-app-site-association"
+  [headers.values]
+    Content-Type = "application/json"
