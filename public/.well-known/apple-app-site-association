@@ -1,0 +1,11 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": ["Y4KRK72Y6M.com.acidstudio.crisp", "Y4KRK72Y6M.com.acidstudio.crisp.staging"],
+        "components": [{"/": "/auth/callback", "?": {"*": "*"}, "comment": "Crisp authentication callback"}]
+      }
+    ]
+  }
+}
